@@ -1,0 +1,6 @@
+{
+  "name": "Kontenly",
+  "description": "Kontenly — Smart Planning, Better Posting. Aplikasi perencanaan jadwal konten, pengelolaan ide & caption, serta pemantauan performa media sosial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
